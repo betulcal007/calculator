@@ -1,3 +1,29 @@
+# Hesap Makinesi
+
+C programlama dili ile yazılmış basit bir komut satırı hesap makinesi.
+
+## Özellikler
+
+- Toplama, çıkarma, çarpma ve bölme işlemleri
+- Sıfıra bölme (division-by-zero) kontrolü
+- Çıkış için E tuşuna, devam etmek için herhangi bir tuşa basma desteği
+
+## Nasıl Çalıştırılır
+
+Derleyin:
+
+```bash
+gcc -std=c11 -Wall -Wextra main.c -o calculator
+```
+
+Windows PowerShell üzerinde çalıştırın:
+
+```powershell
+.\calculator.exe
+```
+
+---
+
 # Calculator
 
 A simple command-line calculator written in C.
